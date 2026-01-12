@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 231 48% 94.1%; /* #E8EAF6 */
+    --foreground: 231 48% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 231 48% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 231 48% 20%;
+    --primary: 231 48% 48%; /* #3F51B5 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 231 48% 88%;
+    --secondary-foreground: 231 48% 20%;
+    --muted: 231 48% 88%;
+    --muted-foreground: 231 48% 40%;
+    --accent: 36 100% 50%; /* #FF9800 */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 231 48% 85%;
+    --input: 0 0% 100%;
+    --ring: 231 48% 48%;
+    --radius: 0.5rem;
+    
+    --sidebar-background: 231 48% 15%; /* Darker blue for sidebar */
+    --sidebar-foreground: 231 48% 85%;
+    --sidebar-primary: 36 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 231 48% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 231 48% 20%;
+    --sidebar-ring: 36 100% 50%;
+  }
+
+  .dark {
+    --background: 231 48% 10%;
+    --foreground: 231 48% 90%;
+    --card: 231 48% 15%;
+    --card-foreground: 231 48% 90%;
+    --popover: 231 48% 15%;
+    --popover-foreground: 231 48% 90%;
+    --primary: 231 48% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 231 48% 25%;
+    --secondary-foreground: 231 48% 90%;
+    --muted: 231 48% 25%;
+    --muted-foreground: 231 48% 60%;
+    --accent: 36 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 231 48% 20%;
+    --input: 231 48% 20%;
+    --ring: 231 48% 48%;
+
+    --sidebar-background: 231 48% 10%;
+    --sidebar-foreground: 231 48% 90%;
+    --sidebar-primary: 36 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 231 48% 20%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 231 48% 15%;
+    --sidebar-ring: 36 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
